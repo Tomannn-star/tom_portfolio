@@ -350,9 +350,10 @@ Bio        : Crafting interactive digital workspaces. Focuses on Vanilla UI desi
         } 
         else if (normalizedCmd === 'projects') {
             const output = `
-1. <span class="highlight">TokoOnline API Gateway</span> - Microservice authorization layer. (NodeJS/Postgres)
-2. <span class="highlight">PyContainer Health Audit</span> - Running Docker scanner CLI widget. (Python/Docker)
-3. <span class="highlight">Algorithmic Maze Solver</span> - Pathfinding simulation canvas app. (Vanilla JS)
+1. <span class="highlight">KasPintar</span> - Sistem informasi uang kas kelas modern. (SvelteKit/Express/SQLite)
+2. <span class="highlight">TokoOnline API Gateway</span> - Microservice authorization layer. (NodeJS/Postgres)
+3. <span class="highlight">PyContainer Health Audit</span> - Running Docker scanner CLI widget. (Python/Docker)
+4. <span class="highlight">Algorithmic Maze Solver</span> - Pathfinding simulation canvas app. (Vanilla JS)
             `;
             appendLine(output, 'output');
         } 
